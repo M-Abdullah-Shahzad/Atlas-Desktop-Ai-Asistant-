@@ -4,6 +4,10 @@
 
 **Atlas** is a personal desktop assistant built around natural voice interaction, a PyQt6 HUD and a collection of computer, file, browser and connected-service tools. It uses Gemini Live for real-time voice conversations and can expose selected controls through a FastAPI phone dashboard.
 
+## Demo video
+
+[Watch the Atlas desktop assistant demo on LinkedIn](https://lnkd.in/p/dDmDtEUK)
+
 > Atlas is actively developed. Available actions depend on the operating system, installed applications, API credentials, integration setup and permission policy. Review and understand actions before granting access.
 
 ## Core capabilities
